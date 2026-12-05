@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** nine lab writeups with screenshot evidence: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, and routing troubleshooting. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** nine lab writeups with screenshot evidence and one VLSM configuration guide awaiting practical verification. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, and routing troubleshooting. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -23,6 +23,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 09 | [Interface Configuration & Device Management](Labs/Lab-09-Interface-Configuration-and-Device-Management.md) | Speed/duplex, port descriptions, unused-port shutdown | Interface states and host checks documented | [Screenshots](Photos/Lab-09/); `.pkt` pending |
 | 11.1 | [Configuring Static Routes](Labs/Lab-11.1-Configuring-Static-Routes.md) | Static routes, routing-table analysis, multi-router connectivity | PC1-to-PC2 ping verified | [Screenshots](Photos/Lab-11.1/); `.pkt` pending |
 | 11.2 | [Troubleshooting Static Routes](Labs/Lab-11.2-Troubleshooting-Static-Routes.md) | Route diagnosis, next-hop and interface corrections, retesting | Final ping verified; R1 cleanup verification pending | [Screenshots](Photos/Lab-11.2/); `.pkt` pending |
+| 15 | [VLSM & Static Routing](Labs/Lab-15-VLSM-and-Static-Routing.md) | Subnet allocation, gateway planning, static-route configuration guide | Address plan checked; device testing pending | Planning diagram and command examples; screenshots and `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -72,7 +73,8 @@ ccna-network-engineering-labs/
     ├── Lab-08-IPv4-Address-Configuration.md
     ├── Lab-09-Interface-Configuration-and-Device-Management.md
     ├── Lab-11.1-Configuring-Static-Routes.md
-    └── Lab-11.2-Troubleshooting-Static-Routes.md
+    ├── Lab-11.2-Troubleshooting-Static-Routes.md
+    └── Lab-15-VLSM-and-Static-Routing.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
