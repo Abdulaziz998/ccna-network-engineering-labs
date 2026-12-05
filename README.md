@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** fifteen lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, and STP. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** sixteen lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, and STP. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -28,6 +28,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 17 | [VLANs Part 2: Trunks & Router-on-a-Stick](Labs/Lab-17-VLANs-Part-2-Trunks-and-Router-on-a-Stick.md) | Trunk lists, native VLAN diagnosis, subinterfaces | VLAN 10 verified; VLAN 30 and inter-VLAN checks pending | [Screenshots](Photos/Lab-17/); `.pkt` pending |
 | 18 | [Multilayer Switching & SVIs](Labs/Lab-18-Multilayer-Switching-SVIs-and-Inter-VLAN-Routing.md) | Routed ports, SVIs, routing enablement, default routes | SVIs and simulated internet ping verified; inter-VLAN host tests pending | [Screenshots](Photos/Lab-18/); `.pkt` pending |
 | 19 | [VTP, Trunking & VLAN Management](Labs/Lab-19-VTP-Trunking-and-VLAN-Management.md) | VTP modes, VLAN synchronization, DTP verification, access assignments | Configuration exercises verified; host ping evidence not supplied | [Screenshots](Photos/Lab-19/); `.pkt` pending |
+| 20 | [Analyzing STP Port Roles](Labs/Lab-20-Analyzing-STP-Port-Roles.md) | Root election, path costs, port-ID tie-breakers, CLI verification | Root bridge and all participating port roles verified | [Screenshots](Photos/Lab-20/); `.pkt` pending |
 | 21 | [Configuring Spanning Tree](Labs/Lab-21-Configuring-Spanning-Tree.md) | Per-VLAN roots, path costs, port-priority diagnosis, PortFast, BPDU Guard | Roots and edge settings verified; priority and path checks pending | [Screenshots](Photos/Lab-21/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
@@ -44,6 +45,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 - Manage switch uplinks, label connections, and disable unused interfaces.
 - Assign switch ports to VLANs and verify routing between VLAN subnets.
 - Configure multilayer-switch SVIs, routed uplinks, and a default route.
+- Analyze STP root elections, cumulative path costs, and port-ID tie-breakers.
 - Configure per-VLAN STP roots and verify PortFast and BPDU Guard settings.
 - Document visible results and distinguish a constructed topology from verified connectivity.
 
@@ -78,6 +80,7 @@ ccna-network-engineering-labs/
 │   ├── Lab-17/  (ten screenshots)
 │   ├── Lab-18/  (eight screenshots)
 │   ├── Lab-19/  (sixteen screenshots)
+│   ├── Lab-20/  (six screenshots)
 │   └── Lab-21/  (ten screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
@@ -94,6 +97,7 @@ ccna-network-engineering-labs/
     ├── Lab-17-VLANs-Part-2-Trunks-and-Router-on-a-Stick.md
     ├── Lab-18-Multilayer-Switching-SVIs-and-Inter-VLAN-Routing.md
     ├── Lab-19-VTP-Trunking-and-VLAN-Management.md
+    ├── Lab-20-Analyzing-STP-Port-Roles.md
     └── Lab-21-Configuring-Spanning-Tree.md
 ```
 
