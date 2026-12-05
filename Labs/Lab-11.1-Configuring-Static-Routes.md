@@ -1,4 +1,4 @@
-# Lab 09 - Configuring Static Routes
+# Lab 11.1 - Configuring Static Routes
 
 ## Overview
 
@@ -8,7 +8,7 @@ I checked the interface addresses, reviewed the routing tables, and used ping to
 
 ## Network Topology
 
-![Two LANs connected through R1, R2, and R3](../Photos/Lab-09/01-network-topology.png)
+![Two LANs connected through R1, R2, and R3](../Photos/Lab-11.1/01-network-topology.png)
 
 The topology contains three Cisco 2911 routers, two Cisco 2960 switches, and two PCs. There are **four IPv4 subnets**: two LANs and two links between routers.
 
@@ -62,19 +62,19 @@ The remaining interfaces use the addresses listed in the table above. The screen
 
 ### R1
 
-![R1 interface addresses and status](../Photos/Lab-09/02-r1-interface-status.png)
+![R1 interface addresses and status](../Photos/Lab-11.1/02-r1-interface-status.png)
 
 G0/0 connects to R2 using `192.168.12.1`, while G0/1 serves LAN 1 using `192.168.1.254`.
 
 ### R2
 
-![R2 interface addresses and status](../Photos/Lab-09/03-r2-interface-status.png)
+![R2 interface addresses and status](../Photos/Lab-11.1/03-r2-interface-status.png)
 
 G0/0 connects to R1 using `192.168.12.2`. G0/1 connects to R3 using `192.168.13.2`.
 
 ### R3
 
-![R3 interface addresses and status](../Photos/Lab-09/04-r3-interface-status.png)
+![R3 interface addresses and status](../Photos/Lab-11.1/04-r3-interface-status.png)
 
 G0/0 connects to R2 using `192.168.13.3`, and G0/1 serves LAN 2 using `192.168.3.254`.
 
@@ -91,7 +91,7 @@ ipconfig
 ping 192.168.1.254
 ```
 
-![PC1 addressing and local gateway replies](../Photos/Lab-09/05-pc1-address-and-gateway.png)
+![PC1 addressing and local gateway replies](../Photos/Lab-11.1/05-pc1-address-and-gateway.png)
 
 PC1 uses `192.168.1.1/24` and gateway `192.168.1.254`. Its gateway test returned four replies with 0% packet loss.
 
@@ -102,7 +102,7 @@ ipconfig
 ping 192.168.3.254
 ```
 
-![PC2 addressing and local gateway replies](../Photos/Lab-09/06-pc2-address-and-gateway.png)
+![PC2 addressing and local gateway replies](../Photos/Lab-11.1/06-pc2-address-and-gateway.png)
 
 PC2 uses `192.168.3.1/24` and gateway `192.168.3.254`. Its gateway test also returned four replies with 0% packet loss.
 
@@ -157,19 +157,19 @@ show ip route
 
 ### R1 Routing Table
 
-![R1 static route to LAN 2](../Photos/Lab-09/07-r1-routing-table.png)
+![R1 static route to LAN 2](../Photos/Lab-11.1/07-r1-routing-table.png)
 
 R1 lists its connected LAN and R1–R2 link, along with an `S` route for `192.168.3.0/24` through G0/0.
 
 ### R2 Routing Table
 
-![R2 static routes to both LANs](../Photos/Lab-09/08-r2-routing-table.png)
+![R2 static routes to both LANs](../Photos/Lab-11.1/08-r2-routing-table.png)
 
 R2 has connected routes for the two router links. Its static routes point toward `192.168.1.0/24` through G0/0 and `192.168.3.0/24` through G0/1.
 
 ### R3 Routing Table
 
-![R3 static return route to LAN 1](../Photos/Lab-09/09-r3-routing-table.png)
+![R3 static return route to LAN 1](../Photos/Lab-11.1/09-r3-routing-table.png)
 
 R3 lists its local LAN and its link to R2 as connected networks. The static route for `192.168.1.0/24` exits G0/0.
 
@@ -183,7 +183,7 @@ From PC1, I tested PC2's address:
 ping 192.168.3.1
 ```
 
-![Successful PC1-to-PC2 ping across three routers](../Photos/Lab-09/10-pc1-to-pc2-ping.png)
+![Successful PC1-to-PC2 ping across three routers](../Photos/Lab-11.1/10-pc1-to-pc2-ping.png)
 
 | Test shown | Packets sent | Replies received | Packet loss |
 | --- | --- | --- | --- |
@@ -217,7 +217,7 @@ I also practiced a useful verification sequence: check interface status, confirm
 
 ## Lab Status
 
-✅ **Lab 09 complete — static routes documented and PC1-to-PC2 connectivity verified.**
+✅ **Lab 11.1 complete — static routes documented and PC1-to-PC2 connectivity verified.**
 
 All 10 screenshots are included. The Packet Tracer `.pkt` file is pending.
 

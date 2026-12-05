@@ -20,7 +20,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 04 | [Basic Device Security](Labs/Lab-04-Basic-Device-Security.md) | CLI modes, enable credentials, configuration saves | R1 verified; SW1 evidence pending | [R1 screenshot](Photos/Day-04/01-r1-password-configuration.png) and CLI excerpts; `.pkt` pending |
 | 06 | [Ethernet LAN Switching](Labs/Lab-06-Ethernet-LAN-Switching-1.md) | ARP/ICMP analysis, MAC learning, table clearing | Ping and table checks verified | [Screenshots](Photos/Day-06/); `.pkt` pending |
 | 08 | [IPv4 Address Configuration](Labs/Lab-08-IPv4-Address-Configuration.md) | Router interfaces, default gateways, cross-subnet ping tests | Interfaces and documented pings verified | [Screenshots](Photos/Lab-08/); `.pkt` pending |
-| 09 | [Configuring Static Routes](Labs/Lab-09-Configuring-Static-Routes.md) | Static routes, routing-table analysis, multi-router connectivity | PC1-to-PC2 ping verified | [Screenshots](Photos/Lab-09/); `.pkt` pending |
+| 11.1 | [Configuring Static Routes](Labs/Lab-11.1-Configuring-Static-Routes.md) | Static routes, routing-table analysis, multi-router connectivity | PC1-to-PC2 ping verified | [Screenshots](Photos/Lab-11.1/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -57,7 +57,7 @@ ccna-network-engineering-labs/
 │   │   └── reference-examples/
 │   ├── Day-06/  (six screenshots)
 │   ├── Lab-08/  (eleven screenshots)
-│   └── Lab-09/  (ten screenshots)
+│   └── Lab-11.1/  (ten screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
@@ -65,7 +65,7 @@ ccna-network-engineering-labs/
     ├── Lab-04-Basic-Device-Security.md
     ├── Lab-06-Ethernet-LAN-Switching-1.md
     ├── Lab-08-IPv4-Address-Configuration.md
-    └── Lab-09-Configuring-Static-Routes.md
+    └── Lab-11.1-Configuring-Static-Routes.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
