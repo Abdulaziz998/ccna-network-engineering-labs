@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** twelve lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, and VLANs. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** thirteen lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, and multilayer switching. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -26,6 +26,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 15 | [VLSM & Static Routing](Labs/Lab-15-VLSM-and-Static-Routing.md) | VLSM allocation, interface addressing, static routes, connectivity testing | PC2-to-PC4 ping verified; PC2 gateway check pending | [Screenshots](Photos/Lab-15/); `.pkt` pending |
 | 16 | [VLANs Part 1 & Inter-VLAN Routing](Labs/Lab-16-VLANs-Part-1-Inter-VLAN-Routing.md) | VLAN membership, access ports, physical-interface routing, broadcast domains | Inter-VLAN replies verified; initial ping losses recorded | [Screenshots](Photos/Lab-16/); `.pkt` pending |
 | 17 | [VLANs Part 2: Trunks & Router-on-a-Stick](Labs/Lab-17-VLANs-Part-2-Trunks-and-Router-on-a-Stick.md) | Trunk lists, native VLAN diagnosis, subinterfaces | VLAN 10 verified; VLAN 30 and inter-VLAN checks pending | [Screenshots](Photos/Lab-17/); `.pkt` pending |
+| 18 | [Multilayer Switching & SVIs](Labs/Lab-18-Multilayer-Switching-SVIs-and-Inter-VLAN-Routing.md) | Routed ports, SVIs, routing enablement, default routes | SVIs and simulated internet ping verified; inter-VLAN host tests pending | [Screenshots](Photos/Lab-18/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -40,6 +41,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 - Allocate VLSM subnets based on host requirements and verify subnet boundaries.
 - Manage switch uplinks, label connections, and disable unused interfaces.
 - Assign switch ports to VLANs and verify routing between VLAN subnets.
+- Configure multilayer-switch SVIs, routed uplinks, and a default route.
 - Document visible results and distinguish a constructed topology from verified connectivity.
 
 ## Planned Learning
@@ -70,7 +72,8 @@ ccna-network-engineering-labs/
 │   ├── Lab-11.2/  (nine screenshots)
 │   ├── Lab-15/  (twelve screenshots)
 │   ├── Lab-16/  (ten screenshots)
-│   └── Lab-17/  (ten screenshots)
+│   ├── Lab-17/  (ten screenshots)
+│   └── Lab-18/  (eight screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
@@ -83,7 +86,8 @@ ccna-network-engineering-labs/
     ├── Lab-11.2-Troubleshooting-Static-Routes.md
     ├── Lab-15-VLSM-and-Static-Routing.md
     ├── Lab-16-VLANs-Part-1-Inter-VLAN-Routing.md
-    └── Lab-17-VLANs-Part-2-Trunks-and-Router-on-a-Stick.md
+    ├── Lab-17-VLANs-Part-2-Trunks-and-Router-on-a-Stick.md
+    └── Lab-18-Multilayer-Switching-SVIs-and-Inter-VLAN-Routing.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
