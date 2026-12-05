@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** eight lab writeups with screenshot evidence: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, and static routing. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** nine lab writeups with screenshot evidence: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, and routing troubleshooting. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -22,6 +22,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 08 | [IPv4 Address Configuration](Labs/Lab-08-IPv4-Address-Configuration.md) | Router interfaces, default gateways, cross-subnet ping tests | Interfaces and documented pings verified | [Screenshots](Photos/Lab-08/); `.pkt` pending |
 | 09 | [Interface Configuration & Device Management](Labs/Lab-09-Interface-Configuration-and-Device-Management.md) | Speed/duplex, port descriptions, unused-port shutdown | Interface states and host checks documented | [Screenshots](Photos/Lab-09/); `.pkt` pending |
 | 11.1 | [Configuring Static Routes](Labs/Lab-11.1-Configuring-Static-Routes.md) | Static routes, routing-table analysis, multi-router connectivity | PC1-to-PC2 ping verified | [Screenshots](Photos/Lab-11.1/); `.pkt` pending |
+| 11.2 | [Troubleshooting Static Routes](Labs/Lab-11.2-Troubleshooting-Static-Routes.md) | Route diagnosis, next-hop and interface corrections, retesting | Final ping verified; R1 cleanup verification pending | [Screenshots](Photos/Lab-11.2/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -60,7 +61,8 @@ ccna-network-engineering-labs/
 │   ├── Day-06/  (six screenshots)
 │   ├── Lab-08/  (eleven screenshots)
 │   ├── Lab-09/  (thirteen screenshots)
-│   └── Lab-11.1/  (ten screenshots)
+│   ├── Lab-11.1/  (ten screenshots)
+│   └── Lab-11.2/  (nine screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
@@ -69,7 +71,8 @@ ccna-network-engineering-labs/
     ├── Lab-06-Ethernet-LAN-Switching-1.md
     ├── Lab-08-IPv4-Address-Configuration.md
     ├── Lab-09-Interface-Configuration-and-Device-Management.md
-    └── Lab-11.1-Configuring-Static-Routes.md
+    ├── Lab-11.1-Configuring-Static-Routes.md
+    └── Lab-11.2-Troubleshooting-Static-Routes.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
