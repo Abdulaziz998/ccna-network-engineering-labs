@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** nine lab writeups with screenshot evidence and one VLSM configuration guide awaiting practical verification. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, and routing troubleshooting. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** ten lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, and VLSM. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -23,7 +23,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 09 | [Interface Configuration & Device Management](Labs/Lab-09-Interface-Configuration-and-Device-Management.md) | Speed/duplex, port descriptions, unused-port shutdown | Interface states and host checks documented | [Screenshots](Photos/Lab-09/); `.pkt` pending |
 | 11.1 | [Configuring Static Routes](Labs/Lab-11.1-Configuring-Static-Routes.md) | Static routes, routing-table analysis, multi-router connectivity | PC1-to-PC2 ping verified | [Screenshots](Photos/Lab-11.1/); `.pkt` pending |
 | 11.2 | [Troubleshooting Static Routes](Labs/Lab-11.2-Troubleshooting-Static-Routes.md) | Route diagnosis, next-hop and interface corrections, retesting | Final ping verified; R1 cleanup verification pending | [Screenshots](Photos/Lab-11.2/); `.pkt` pending |
-| 15 | [VLSM & Static Routing](Labs/Lab-15-VLSM-and-Static-Routing.md) | Subnet allocation, gateway planning, static-route configuration guide | Address plan checked; device testing pending | Planning diagram and command examples; screenshots and `.pkt` pending |
+| 15 | [VLSM & Static Routing](Labs/Lab-15-VLSM-and-Static-Routing.md) | VLSM allocation, interface addressing, static routes, connectivity testing | PC2-to-PC4 ping verified; PC2 gateway check pending | [Screenshots](Photos/Lab-15/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -35,6 +35,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 - Configure privileged access and verify saved IOS settings.
 - Configure IPv4 router interfaces and host gateways, then verify communication across subnets.
 - Configure static routes between remote LANs and verify the return path with ping.
+- Allocate VLSM subnets based on host requirements and verify subnet boundaries.
 - Manage switch uplinks, label connections, and disable unused interfaces.
 - Document visible results and distinguish a constructed topology from verified connectivity.
 
@@ -63,7 +64,8 @@ ccna-network-engineering-labs/
 │   ├── Lab-08/  (eleven screenshots)
 │   ├── Lab-09/  (thirteen screenshots)
 │   ├── Lab-11.1/  (ten screenshots)
-│   └── Lab-11.2/  (nine screenshots)
+│   ├── Lab-11.2/  (nine screenshots)
+│   └── Lab-15/  (twelve screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
