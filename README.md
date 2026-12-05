@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** seven lab writeups with screenshot evidence: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, and static routing. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** eight lab writeups with screenshot evidence: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, and static routing. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -20,6 +20,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 04 | [Basic Device Security](Labs/Lab-04-Basic-Device-Security.md) | CLI modes, enable credentials, configuration saves | R1 verified; SW1 evidence pending | [R1 screenshot](Photos/Day-04/01-r1-password-configuration.png) and CLI excerpts; `.pkt` pending |
 | 06 | [Ethernet LAN Switching](Labs/Lab-06-Ethernet-LAN-Switching-1.md) | ARP/ICMP analysis, MAC learning, table clearing | Ping and table checks verified | [Screenshots](Photos/Day-06/); `.pkt` pending |
 | 08 | [IPv4 Address Configuration](Labs/Lab-08-IPv4-Address-Configuration.md) | Router interfaces, default gateways, cross-subnet ping tests | Interfaces and documented pings verified | [Screenshots](Photos/Lab-08/); `.pkt` pending |
+| 09 | [Interface Configuration & Device Management](Labs/Lab-09-Interface-Configuration-and-Device-Management.md) | Speed/duplex, port descriptions, unused-port shutdown | Interface states and host checks documented | [Screenshots](Photos/Lab-09/); `.pkt` pending |
 | 11.1 | [Configuring Static Routes](Labs/Lab-11.1-Configuring-Static-Routes.md) | Static routes, routing-table analysis, multi-router connectivity | PC1-to-PC2 ping verified | [Screenshots](Photos/Lab-11.1/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
@@ -32,6 +33,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 - Configure privileged access and verify saved IOS settings.
 - Configure IPv4 router interfaces and host gateways, then verify communication across subnets.
 - Configure static routes between remote LANs and verify the return path with ping.
+- Manage switch uplinks, label connections, and disable unused interfaces.
 - Document visible results and distinguish a constructed topology from verified connectivity.
 
 ## Planned Learning
@@ -57,6 +59,7 @@ ccna-network-engineering-labs/
 │   │   └── reference-examples/
 │   ├── Day-06/  (six screenshots)
 │   ├── Lab-08/  (eleven screenshots)
+│   ├── Lab-09/  (thirteen screenshots)
 │   └── Lab-11.1/  (ten screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
@@ -65,6 +68,7 @@ ccna-network-engineering-labs/
     ├── Lab-04-Basic-Device-Security.md
     ├── Lab-06-Ethernet-LAN-Switching-1.md
     ├── Lab-08-IPv4-Address-Configuration.md
+    ├── Lab-09-Interface-Configuration-and-Device-Management.md
     └── Lab-11.1-Configuring-Static-Routes.md
 ```
 
