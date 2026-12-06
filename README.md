@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** twenty-two lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** twenty-three lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -36,6 +36,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 25 | [EIGRP Neighbors & Load-Balancing Preparation](Labs/Lab-25-EIGRP-Neighbors-Auto-Summary-and-Load-Balancing.md) | EIGRP AS, loopbacks, auto-summary, passive interfaces, variance | Adjacencies verified; advertisements and unequal-cost load balancing pending | [Screenshots](Photos/Lab-25/); `.pkt` pending |
 | 26 | [OSPF ASBR & Default Routes](Labs/Lab-26-OSPF-ASBR-Default-Route-and-Passive-Interfaces.md) | Area 0, passive interfaces, external defaults, equal-cost multipath | ASBR and R2/R4 defaults verified; final configuration and connectivity checks pending | [Screenshots](Photos/Lab-26/); `.pkt` pending |
 | 27 | [OSPF Reference Bandwidth & Route Selection](Labs/Lab-27-OSPF-Reference-Bandwidth-and-Default-Route-Selection.md) | Interface costs, ASBR defaults, E2 path selection, Hello fields | R1/R4 bandwidth changes and R4 default verified; gateway and Hello checks pending | [Screenshots](Photos/Lab-27/); `.pkt` pending |
+| 28 | [OSPF Troubleshooting](Labs/Lab-28-OSPF-Troubleshooting-Serial-Links-Neighbors-and-Routes.md) | Serial links, neighbor diagnosis, LAN routes, ASBR defaults, LSDB analysis | LAN route, R5 neighbors, and both PC pings verified; repair details pending | [Screenshots](Photos/Lab-28/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -93,7 +94,8 @@ ccna-network-engineering-labs/
 │   ├── Lab-24/  (eight screenshots)
 │   ├── Lab-25/  (twelve screenshots)
 │   ├── Lab-26/  (eleven screenshots)
-│   └── Lab-27/  (ten screenshots)
+│   ├── Lab-27/  (ten screenshots)
+│   └── Lab-28/  (eight screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
@@ -116,7 +118,8 @@ ccna-network-engineering-labs/
     ├── Lab-24-Floating-Static-Routes-and-Failover-Testing.md
     ├── Lab-25-EIGRP-Neighbors-Auto-Summary-and-Load-Balancing.md
     ├── Lab-26-OSPF-ASBR-Default-Route-and-Passive-Interfaces.md
-    └── Lab-27-OSPF-Reference-Bandwidth-and-Default-Route-Selection.md
+    ├── Lab-27-OSPF-Reference-Bandwidth-and-Default-Route-Selection.md
+    └── Lab-28-OSPF-Troubleshooting-Serial-Links-Neighbors-and-Routes.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
