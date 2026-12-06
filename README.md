@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** seventeen lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, and RSTP. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** eighteen lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -31,6 +31,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 20 | [Analyzing STP Port Roles](Labs/Lab-20-Analyzing-STP-Port-Roles.md) | Root election, path costs, port-ID tie-breakers, CLI verification | Root bridge and all participating port roles verified | [Screenshots](Photos/Lab-20/); `.pkt` pending |
 | 21 | [Configuring Spanning Tree](Labs/Lab-21-Configuring-Spanning-Tree.md) | Per-VLAN roots, path costs, port-priority diagnosis, PortFast, BPDU Guard | Roots and edge settings verified; priority and path checks pending | [Screenshots](Photos/Lab-21/); `.pkt` pending |
 | 22 | [RSTP Root Behavior & Link Types](Labs/Lab-22-RSTP-Root-Bridge-and-Link-Types.md) | Backup versus alternate roles, shared links, edge-port configuration | Port roles and edge settings verified; manual link-type overrides unconfirmed | [Screenshots](Photos/Lab-22/); `.pkt` pending |
+| 23 | [EtherChannel & Load Balancing](Labs/Lab-23-EtherChannel-LACP-PAgP-and-Load-Balancing.md) | LACP, PAgP diagnosis, routed channels, static routes, hashing | LACP, PC2 ping, and hashing verified; PAgP and routed-member checks pending | [Screenshots](Photos/Lab-23/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -83,7 +84,8 @@ ccna-network-engineering-labs/
 │   ├── Lab-19/  (sixteen screenshots)
 │   ├── Lab-20/  (six screenshots)
 │   ├── Lab-21/  (ten screenshots)
-│   └── Lab-22/  (ten screenshots)
+│   ├── Lab-22/  (ten screenshots)
+│   └── Lab-23/  (twelve screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
@@ -101,7 +103,8 @@ ccna-network-engineering-labs/
     ├── Lab-19-VTP-Trunking-and-VLAN-Management.md
     ├── Lab-20-Analyzing-STP-Port-Roles.md
     ├── Lab-21-Configuring-Spanning-Tree.md
-    └── Lab-22-RSTP-Root-Bridge-and-Link-Types.md
+    ├── Lab-22-RSTP-Root-Bridge-and-Link-Types.md
+    └── Lab-23-EtherChannel-LACP-PAgP-and-Load-Balancing.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
