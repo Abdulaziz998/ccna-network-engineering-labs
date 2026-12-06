@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** twenty-four lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** twenty-five lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -38,6 +38,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 27 | [OSPF Reference Bandwidth & Route Selection](Labs/Lab-27-OSPF-Reference-Bandwidth-and-Default-Route-Selection.md) | Interface costs, ASBR defaults, E2 path selection, Hello fields | R1/R4 bandwidth changes and R4 default verified; gateway and Hello checks pending | [Screenshots](Photos/Lab-27/); `.pkt` pending |
 | 28 | [OSPF Troubleshooting](Labs/Lab-28-OSPF-Troubleshooting-Serial-Links-Neighbors-and-Routes.md) | Serial links, neighbor diagnosis, LAN routes, ASBR defaults, LSDB analysis | LAN route, R5 neighbors, and both PC pings verified; repair details pending | [Screenshots](Photos/Lab-28/); `.pkt` pending |
 | 29 | [OSPF Bandwidth, ASBR & Hello Review](Labs/Lab-29-OSPF-Reference-Bandwidth-ASBR-and-Hello-Review.md) | Consistent reference bandwidth, adjacencies, E2 path selection, evidence review | All-router bandwidth and R4 default verified; host and Hello checks pending | [Screenshots](Photos/Lab-29/); `.pkt` pending |
+| 30 | [HSRP Gateway Redundancy](Labs/Lab-30-HSRP-Gateway-Redundancy-Preemption-and-Virtual-IPs.md) | Virtual gateways, priorities, preemption, ARP, recovery verification | Roles, VIP mapping, and R1 recovery verified; direct R2 takeover capture pending | [Screenshots](Photos/Lab-30/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -97,7 +98,8 @@ ccna-network-engineering-labs/
 │   ├── Lab-26/  (eleven screenshots)
 │   ├── Lab-27/  (ten screenshots)
 │   ├── Lab-28/  (eight screenshots)
-│   └── Lab-29/  (twenty screenshots)
+│   ├── Lab-29/  (twenty screenshots)
+│   └── Lab-30/  (nine screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
@@ -122,7 +124,8 @@ ccna-network-engineering-labs/
     ├── Lab-26-OSPF-ASBR-Default-Route-and-Passive-Interfaces.md
     ├── Lab-27-OSPF-Reference-Bandwidth-and-Default-Route-Selection.md
     ├── Lab-28-OSPF-Troubleshooting-Serial-Links-Neighbors-and-Routes.md
-    └── Lab-29-OSPF-Reference-Bandwidth-ASBR-and-Hello-Review.md
+    ├── Lab-29-OSPF-Reference-Bandwidth-ASBR-and-Hello-Review.md
+    └── Lab-30-HSRP-Gateway-Redundancy-Preemption-and-Virtual-IPs.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
