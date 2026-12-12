@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** twenty-eight lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** twenty-nine lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -42,6 +42,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 31 | [IPv6 Dual-Stack Configuration](Labs/Lab-31-IPv6-Dual-Stack-Multi-LAN-Configuration.md) | IPv4/IPv6 addressing, interface configuration, host gateways | Addresses and PC2/PC3 gateways verified; PC1 gateways, forwarding, and ping checks pending | [Screenshots](Photos/Lab-31/); `.pkt` pending |
 | 32 | [IPv6 EUI-64, Link-Local & Static Routes](Labs/Lab-32-IPv6-EUI-64-Link-Local-and-Static-Routes.md) | Interface ID calculation, link-local transit, IPv6 next hops, ping verification | LAN/transit addresses and PC1-to-PC2 ping verified; exact route configuration pending | [Screenshots](Photos/Lab-32/); `.pkt` pending |
 | 33 | [IPv6 Static Routes, SLAAC & Backup Paths](Labs/Lab-33-IPv6-Static-Routes-SLAAC-and-Backup-Paths.md) | Prefix specificity, route-table analysis, floating-route design, SLAAC diagnosis | Static addresses and routes captured; SLAAC, backup preference, and connectivity checks pending | [Screenshots](Photos/Lab-33/); `.pkt` pending |
+| 34 | [OSPF & Standard ACL Policies](Labs/Lab-34-OSPF-and-Standard-ACL-Policy-Enforcement.md) | OSPF adjacency, numbered ACLs, source filtering, interface direction | FULL adjacency and R1 ACL contents verified; LAN routes, R2 ACLs, and traffic tests pending | [Screenshots](Photos/Lab-34/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -106,7 +107,8 @@ ccna-network-engineering-labs/
 │   ├── Lab-30/  (nine screenshots)
 │   ├── Lab-31/  (six screenshots)
 │   ├── Lab-32/  (seven screenshots)
-│   └── Lab-33/  (nine screenshots)
+│   ├── Lab-33/  (nine screenshots)
+│   └── Lab-34/  (four screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
@@ -135,7 +137,8 @@ ccna-network-engineering-labs/
     ├── Lab-30-HSRP-Gateway-Redundancy-Preemption-and-Virtual-IPs.md
     ├── Lab-31-IPv6-Dual-Stack-Multi-LAN-Configuration.md
     ├── Lab-32-IPv6-EUI-64-Link-Local-and-Static-Routes.md
-    └── Lab-33-IPv6-Static-Routes-SLAAC-and-Backup-Paths.md
+    ├── Lab-33-IPv6-Static-Routes-SLAAC-and-Backup-Paths.md
+    └── Lab-34-OSPF-and-Standard-ACL-Policy-Enforcement.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
