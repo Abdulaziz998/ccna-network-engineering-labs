@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** twenty-six lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** twenty-seven lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -40,6 +40,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 29 | [OSPF Bandwidth, ASBR & Hello Review](Labs/Lab-29-OSPF-Reference-Bandwidth-ASBR-and-Hello-Review.md) | Consistent reference bandwidth, adjacencies, E2 path selection, evidence review | All-router bandwidth and R4 default verified; host and Hello checks pending | [Screenshots](Photos/Lab-29/); `.pkt` pending |
 | 30 | [HSRP Gateway Redundancy](Labs/Lab-30-HSRP-Gateway-Redundancy-Preemption-and-Virtual-IPs.md) | Virtual gateways, priorities, preemption, ARP, recovery verification | Roles, VIP mapping, and R1 recovery verified; direct R2 takeover capture pending | [Screenshots](Photos/Lab-30/); `.pkt` pending |
 | 31 | [IPv6 Dual-Stack Configuration](Labs/Lab-31-IPv6-Dual-Stack-Multi-LAN-Configuration.md) | IPv4/IPv6 addressing, interface configuration, host gateways | Addresses and PC2/PC3 gateways verified; PC1 gateways, forwarding, and ping checks pending | [Screenshots](Photos/Lab-31/); `.pkt` pending |
+| 32 | [IPv6 EUI-64, Link-Local & Static Routes](Labs/Lab-32-IPv6-EUI-64-Link-Local-and-Static-Routes.md) | Interface ID calculation, link-local transit, IPv6 next hops, ping verification | LAN/transit addresses and PC1-to-PC2 ping verified; exact route configuration pending | [Screenshots](Photos/Lab-32/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -102,7 +103,8 @@ ccna-network-engineering-labs/
 │   ├── Lab-28/  (eight screenshots)
 │   ├── Lab-29/  (twenty screenshots)
 │   ├── Lab-30/  (nine screenshots)
-│   └── Lab-31/  (six screenshots)
+│   ├── Lab-31/  (six screenshots)
+│   └── Lab-32/  (seven screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
@@ -129,7 +131,8 @@ ccna-network-engineering-labs/
     ├── Lab-28-OSPF-Troubleshooting-Serial-Links-Neighbors-and-Routes.md
     ├── Lab-29-OSPF-Reference-Bandwidth-ASBR-and-Hello-Review.md
     ├── Lab-30-HSRP-Gateway-Redundancy-Preemption-and-Virtual-IPs.md
-    └── Lab-31-IPv6-Dual-Stack-Multi-LAN-Configuration.md
+    ├── Lab-31-IPv6-Dual-Stack-Multi-LAN-Configuration.md
+    └── Lab-32-IPv6-EUI-64-Link-Local-and-Static-Routes.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
