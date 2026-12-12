@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** twenty-five lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** twenty-six lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -39,6 +39,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 28 | [OSPF Troubleshooting](Labs/Lab-28-OSPF-Troubleshooting-Serial-Links-Neighbors-and-Routes.md) | Serial links, neighbor diagnosis, LAN routes, ASBR defaults, LSDB analysis | LAN route, R5 neighbors, and both PC pings verified; repair details pending | [Screenshots](Photos/Lab-28/); `.pkt` pending |
 | 29 | [OSPF Bandwidth, ASBR & Hello Review](Labs/Lab-29-OSPF-Reference-Bandwidth-ASBR-and-Hello-Review.md) | Consistent reference bandwidth, adjacencies, E2 path selection, evidence review | All-router bandwidth and R4 default verified; host and Hello checks pending | [Screenshots](Photos/Lab-29/); `.pkt` pending |
 | 30 | [HSRP Gateway Redundancy](Labs/Lab-30-HSRP-Gateway-Redundancy-Preemption-and-Virtual-IPs.md) | Virtual gateways, priorities, preemption, ARP, recovery verification | Roles, VIP mapping, and R1 recovery verified; direct R2 takeover capture pending | [Screenshots](Photos/Lab-30/); `.pkt` pending |
+| 31 | [IPv6 Dual-Stack Configuration](Labs/Lab-31-IPv6-Dual-Stack-Multi-LAN-Configuration.md) | IPv4/IPv6 addressing, interface configuration, host gateways | Addresses and PC2/PC3 gateways verified; PC1 gateways, forwarding, and ping checks pending | [Screenshots](Photos/Lab-31/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -56,6 +57,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 - Configure multilayer-switch SVIs, routed uplinks, and a default route.
 - Analyze STP root elections, cumulative path costs, and port-ID tie-breakers.
 - Configure per-VLAN STP roots and verify PortFast and BPDU Guard settings.
+- Configure dual-stack router interfaces and inspect separate IPv4 and IPv6 host gateways.
 - Document visible results and distinguish a constructed topology from verified connectivity.
 
 ## Planned Learning
@@ -99,7 +101,8 @@ ccna-network-engineering-labs/
 │   ├── Lab-27/  (ten screenshots)
 │   ├── Lab-28/  (eight screenshots)
 │   ├── Lab-29/  (twenty screenshots)
-│   └── Lab-30/  (nine screenshots)
+│   ├── Lab-30/  (nine screenshots)
+│   └── Lab-31/  (six screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
@@ -125,7 +128,8 @@ ccna-network-engineering-labs/
     ├── Lab-27-OSPF-Reference-Bandwidth-and-Default-Route-Selection.md
     ├── Lab-28-OSPF-Troubleshooting-Serial-Links-Neighbors-and-Routes.md
     ├── Lab-29-OSPF-Reference-Bandwidth-ASBR-and-Hello-Review.md
-    └── Lab-30-HSRP-Gateway-Redundancy-Preemption-and-Virtual-IPs.md
+    ├── Lab-30-HSRP-Gateway-Redundancy-Preemption-and-Virtual-IPs.md
+    └── Lab-31-IPv6-Dual-Stack-Multi-LAN-Configuration.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
