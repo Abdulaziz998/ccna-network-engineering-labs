@@ -8,7 +8,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 
 [Explore Lab 01: Packet Tracer Introduction](Labs/Lab-01-Packet-Tracer-Introduction.md) — a two-branch topology with 12 devices, labeled endpoints, and documented connections.
 
-**Current progress:** thirty-three lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
+**Current progress:** thirty-four lab writeups with screenshot evidence. The documented exercises cover: topology construction, connecting devices, OSI/DHCP analysis, basic device security, Ethernet switching, IPv4 router configuration, interface management, static routing, routing troubleshooting, VLSM, VLANs, multilayer switching, VTP, STP, RSTP, and EtherChannel. Saved Packet Tracer files are pending. Verification results are recorded separately for each lab.
 
 ## Lab Progress
 
@@ -47,6 +47,7 @@ I am building practical networking skills through Jeremy's IT Lab and documentin
 | 36 | [Network Discovery: CDP & LLDP](Labs/Lab-36-Network-Discovery-CDP-and-LLDP.md) | Neighbor discovery, interface mapping, CDP removal, LLDP transmit/receive | Router discovery and PC-port settings captured; switch-wide settings and full neighbor checks pending | [Screenshots](Photos/Lab-36/); `.pkt` pending |
 | 37 | [NTP: Network Time Synchronization](Labs/Lab-37-NTP-Network-Time-Synchronization.md) | Software clocks, time zones, NTP hierarchy, authentication, calendar updates | Selected associations captured; authentication, R3 time zone, and calendar verification pending | [Screenshots](Photos/Lab-37/); `.pkt` pending |
 | 38 | [DNS Configuration & Name Resolution](Labs/Lab-38-DNS-Configuration-and-Name-Resolution.md) | Client DNS, local host entries, default routing, name-based ping | PC DNS and name resolution captured; R1 resolver/self entry and packet analysis pending | [Screenshots](Photos/Lab-38/); `.pkt` pending |
+| 39 | [DHCP Server, Client & Relay](Labs/Lab-39-DHCP-Server-Client-and-Relay.md) | DHCP pools, exclusions, router client, relay, lease troubleshooting | Leases captured; POOL1, helper, and PC2 gateway discrepancies documented; final checks pending | [Screenshots](Photos/Lab-39/); `.pkt` pending |
 
 ## Skills Demonstrated So Far
 
@@ -116,7 +117,8 @@ ccna-network-engineering-labs/
 │   ├── Lab-35/  (eight screenshots)
 │   ├── Lab-36/  (eleven screenshots)
 │   ├── Lab-37/  (ten screenshots)
-│   └── Lab-38/  (seven screenshots)
+│   ├── Lab-38/  (seven screenshots)
+│   └── Lab-39/  (six screenshots)
 └── Labs/
     ├── Lab-01-Packet-Tracer-Introduction.md
     ├── Lab-02-Connecting-Devices.md
@@ -150,7 +152,8 @@ ccna-network-engineering-labs/
     ├── Lab-35-Extended-ACLs-Destination-and-Port-Filtering.md
     ├── Lab-36-Network-Discovery-CDP-and-LLDP.md
     ├── Lab-37-NTP-Network-Time-Synchronization.md
-    └── Lab-38-DNS-Configuration-and-Name-Resolution.md
+    ├── Lab-38-DNS-Configuration-and-Name-Resolution.md
+    └── Lab-39-DHCP-Server-Client-and-Relay.md
 ```
 
 **[Labs](Labs/)** contains the writeups, named by lab number and topic. **[Photos](Photos/)** contains the original lab screenshots, grouped by lab.
